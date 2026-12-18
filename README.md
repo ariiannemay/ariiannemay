@@ -5,12 +5,12 @@
 
 <p align="center">
   <a href="https://discord.gg/studywithme">
-    <img src="https://raw.githubusercontent.com/ariiannemay/ariiannemay/main/swm%20full%20logo%20with%20name.png" width="25" height="25" alt="SWM" />&nbsp;
+    <img src="https://raw.githubusercontent.com/ariiannemay/ariiannemay/main/Photos/swm%20full%20logo%20with%20name.png" width="25" height="25" alt="SWM" />&nbsp;
     <img src="https://img.shields.io/badge/STUDY%20WITH%20ME-007bff?style=for-the-badge&logo=discord&logoColor=white" alt="Study With Me" />
   </a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://discord.com/oauth2/authorize?client_id=1387792853236842576">
-    <img src="https://raw.githubusercontent.com/ariiannemay/ariiannemay/main/ForestSessionApp%20Icon.png" width="25" height="25" alt="PWM" />&nbsp;
+    <img src="https://raw.githubusercontent.com/ariiannemay/ariiannemay/main/Photos/ForestSessionApp%20Icon.png" width="25" height="25" alt="PWM" />&nbsp;
     <img src="https://img.shields.io/badge/PLANT%20WITH%20ME-2ecc71?style=for-the-badge&logo=discord&logoColor=white" alt="Plant With Me" />
   </a>
   &nbsp;&nbsp;&nbsp;
